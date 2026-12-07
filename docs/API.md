@@ -37,4 +37,4 @@ Métodos mutáveis exigem `X-Painel-Rame: 1`; se `Sec-Fetch-Site` é informado, 
 
 Criação/edição recebem `titulo`, `descricao` e upload `fotos`. Edição exige `versao` e `manterFotos` (string JSON com índices de fotos preservadas); exclusão de evento exige JSON com `versao`. O contrato completo de edição está no controlador de eventos e em `backend/views/assets/admin.js`; confira os campos antes de implementar outro cliente. Não confundir limite por envio com total por evento.
 
-Retornos incluem 401 (sessão), 403 (permissão/origem), 404 (recurso), 409 (versão) e 429 (limite). Não foram realizadas ações remotas de escrita nesta revisão.
+Retornos incluem 401 (sessão), 403 (permissão/origem), 404 (recurso), 409 (versão) e 429 (limite).

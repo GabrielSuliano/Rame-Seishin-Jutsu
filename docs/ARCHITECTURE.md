@@ -22,6 +22,6 @@ Não há FK de autoria entre eventos e administradores. Caminhos de Storage tamb
 
 `npm run build` remove/recria `dist/`, copia recursos e, com `URL_BACKEND_PUBLICO`, escreve a origem no módulo público. A variável contém URL pública, nunca segredo.
 
-O backend serve `/api`, `/admin`, `/painel-assets` e `dist`. `RENDER=true` ou `NF_DEPLOYMENT_SHA` ajustam trust proxy para um salto; conferir a topologia da hospedagem. Arquivos de provedor não comprovam implantação ativa.
+O backend serve `/api`, `/admin`, `/painel-assets` e `dist`. `RENDER=true` ou `NF_DEPLOYMENT_SHA` ajustam trust proxy para um salto; conferir a topologia da hospedagem.
 
-Preparar um ambiente requer revisar SQL e contas em instância isolada. Esta alteração documental não aplica SQL, não cria contas e não modifica produção.
+Prepare o ambiente de desenvolvimento com as migrations e as contas indicadas no README.
